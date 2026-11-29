@@ -4,17 +4,12 @@
     "name": "Niklas Heringer",
     "url": "https://github.com/mev0lent"
   },
-  "description": "Use AI and stay the master of your work: Socratic gates and an owner's paper per project.",
+  "description": "Learn by doing with a hands-on tutor and a learning paper per project.",
   "plugins": [
     {
       "name": "elenchus",
       "source": "./plugins/elenchus",
-      "description": "Socratic gates and owner's papers: think first, then own every decision of a project. Claude Code, Cowork, Codex and Mistral Vibe."
-    },
-    {
-      "name": "elenchus-ui",
-      "source": "./plugins/elenchus-ui",
-      "description": "Optional, Claude Code CLI only: focus card beside the input, compact Elenchus tool rendering, two themes. Needs elenchus."
+      "description": "Learn by doing, with a tutor beside you: focused tasks with blanks, one why-question per step, ready-to-run tests, review with the real tools, and a revisit-friendly learning paper."
     }
   ]
 }

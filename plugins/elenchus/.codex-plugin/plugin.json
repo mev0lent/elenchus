@@ -1,18 +1,17 @@
 {
   "name": "elenchus",
-  "version": "0.11.0",
-  "description": "Socratic gates and owner's papers. Explain, predict or propose first; own a project decision by passing a gate on it.",
+  "version": "1.0.0",
+  "description": "Learn by doing, with a tutor beside you: focused tasks with blanks, one why-question per step, ready-to-run tests, review with the real tools, and a revisit-friendly learning paper.",
   "author": {
     "name": "Niklas Heringer",
     "url": "https://github.com/mev0lent"
   },
-  "hooks": "./hooks/hooks.json",
   "interface": {
     "displayName": "Elenchus",
     "category": "Productivity",
-    "shortDescription": "Socratic learning gates: you think first, the agent probes.",
+    "shortDescription": "A hands-on tutor: you edit, it explains, tests and reviews.",
     "defaultPrompt": [
-      "elenchus learn explain TLS handshakes"
+      "elenchus teach the first task of my assignment"
     ]
   }
 }

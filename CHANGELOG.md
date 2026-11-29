@@ -1,5 +1,35 @@
 # Changelog
 
+## 1.0.0 - 2026-11-29
+
+Elenchus becomes a hands-on tutor. The rigid gates are replaced by the loop that worked in practice:
+ground in the real material, a short why, one focused task with blanks, one check question, review with
+the real tools, a ready-to-run test for every piece of logic, and a revisit-friendly learning paper.
+
+- New `tutor` skill and commands `/elenchus:teach`, `/elenchus:test`, `/elenchus:paper`, `/elenchus:recall`,
+  `/elenchus:handover`.
+- Learning paper template: named cards (never numbered) with example, first thought, hook and self-test
+  question; diagrams instead of big tables; progress checklists; a self-test appendix.
+- `HANDOVER.md` template so a new session continues exactly where the last one ended.
+- Test template: sheet cases and edge cases, expected value and why, ✓/✗ per line, exit 1 on failure.
+- The only hook is SessionStart, and it is silent outside taught projects. Nothing blocks tools or replies.
+
+Removed: the gate engine (`elenchus.py`, `paper.py`, launcher), gates and modes, `own` and owner's papers,
+Anki cards, the knowledge graph CLI, always-on mode, `focus`, `status`, `off`, the Vibe hooks and the
+`elenchus-ui` plugin.
+
+Migration: refresh the plugin and start a new session. Old `.elenchus/` folders and notes in
+`~/.config/elenchus/graph` are not touched; delete them when you no longer need them.
+
+## 0.12.0 - 2026-11-23
+
+- Start open work with a reversible, verified change. Save decide gates for consequential choices that block progress.
+- Put the decision and its hardest test in one prompt. Assess a sound reply and resume work in the same turn.
+- Group related tests and the defended conclusion in one challenge for explain, propose, and own. Own starts by challenging the formal statement already in the paper.
+- Elenchus UI 0.6.1 shows the current challenge and keeps the open-work status accurate.
+
+Existing gate records need no migration. Refresh the installed plugin and start a fresh host session.
+
 ## 0.11.0 - 2026-11-11
 
 - Remove opening/question bookkeeping calls on all three hosts: Stop pins opening

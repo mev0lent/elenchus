@@ -1,13 +1,9 @@
 ---
-name: "recall"
+name: recall
 user-invocable: true
-description: Re-test something you passed before, from memory. Usage /elenchus:recall [words]. Without words it takes the note you have not touched longest.
+description: Self-test from the learning paper: ask the paper's questions one at a time, the user answers from memory, then compare with the card. Usage /elenchus:recall [words]
 argument-hint: "[words]"
 ---
-ELENCHUS-COMMAND recall $ARGUMENTS
+Read `learning-paper/main.typ`. Collect the cards with an `ask:`; if words are given ($ARGUMENTS), keep the cards whose name or body match, else prefer `explained` cards and the oldest ones.
 
-Load the `socratic` skill and follow the ELENCHUS block the hook added to this turn. It starts a recall gate on one note of the user's knowledge graph and shows you their earlier entry, or says there is nothing to recall.
-
-Ask the user to reproduce from memory what they concluded and why. Do not show, quote or paraphrase their old entry before they have answered. Then probe what faded or changed, and say plainly what held. One question per turn, under the word cap.
-
-On Mistral Vibe, use the phase and session prefix already supplied by a CLI or tool result. If none is available, bootstrap once with `python3 <plugin>/scripts/elenchus.py status --brief`, where `<plugin>` is two directories above this file (usually `~/.vibe/plugins/elenchus`). Do not fetch status again just to verify a successful move.
+Ask one question at a time, without showing the card. After the user answers from memory: what held, what faded or drifted (quote the card's example), and one follow-up if the gap is real. When an `explained` card is now shown in their own words, mark it `understood` and recompile the paper. At the end, one line: how many held, which card to look at again.
