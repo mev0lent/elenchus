@@ -1,7 +1,7 @@
 {
   "name": "elenchus",
-  "version": "0.11.0",
-  "description": "Socratic gates and owner's papers. Explain, predict or propose first; own a project decision by passing a gate on it.",
+  "version": "1.0.0",
+  "description": "Learn by doing, with a tutor beside you: focused tasks with blanks, one why-question per step, ready-to-run tests, review with the real tools, and a revisit-friendly learning paper.",
   "author": {
     "name": "Niklas Heringer",
     "url": "https://github.com/mev0lent"
